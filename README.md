@@ -64,11 +64,8 @@ B. Drain Characteristics
 17.	Identify the cut-off, linear and saturation regions.
 18.	Determine the drain resistance rd from the slope of the drain characteristic.
 # OUTPUT GRAPH:
-**A. Transfer Characteristics**
-<img width="1117" height="307" alt="WhatsApp Image 2026-11-26 at 10 25 14 AM" src="https://github.com/user-attachments/assets/c4c61e2c-5113-4ef3-86b4-e4f5533381f2" />
+<img width="1599" height="1072" alt="WhatsApp Image 2026-12-10 at 8 36 20 AM (1)" src="https://github.com/user-attachments/assets/156d4053-dc4a-4071-a028-d84753523a49" />
 
-**B. Drain Characteristics**
-<img width="1117" height="307" alt="WhatsApp Image 2026-11-26 at 10 25 22 AM" src="https://github.com/user-attachments/assets/93e36ae1-48fe-4967-b71c-3e86eb3f0312" />
 
 
 
